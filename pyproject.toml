@@ -1,6 +1,6 @@
 [project]
 name = "pandocster"
-version = "2.7.0"
+version = "2.7.0.post1"
 readme = "README.md"
 license = {file = "LICENSE.txt"}
 authors = [
@@ -9,7 +9,7 @@ authors = [
 keywords = ["pandoc", "pandocster", "pandoc-filters", "doc-as-code", "documentation", "markdown", "pdf", "html", "docx"]
 description = "Pandocster: a CLI helper around pandoc workflows, it helps you to build your documentation from markdown files."
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "Intended Audience :: Information Technology",
     "Intended Audience :: Science/Research",

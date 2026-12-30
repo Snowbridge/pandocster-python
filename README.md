@@ -1,3 +1,11 @@
+<!-- markdownlint-disable-file MD041 -->
+
+> 🪦 **Notice:** The Python implementation of Pandocster is no longer maintained
+> and will not receive further development. Its source will move to the archive
+> repository [Snowbridge/pandocster-python](https://github.com/Snowbridge/pandocster-python).
+> The product name and [Snowbridge/pandocster](https://github.com/Snowbridge/pandocster)
+> are reserved for a new implementation.
+
 # Pandocster
 
 Pandocster is a CLI helper around [pandoc](https://pandoc.org/) workflows. It builds a single document (PDF, HTML, and
